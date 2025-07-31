@@ -2,9 +2,6 @@
 
 A comprehensive question-answering system that combines Google Cloud's Vertex AI Matching Engine with PaLM (Pathways Language Model) to create an intelligent retrieval-augmented generation (RAG) system. This project demonstrates how to build a production-ready AI application using Google Cloud services.
 
-## 🌟 Live Demo
-
-Access the live demo: [https://llmops-demos-frg.web.app](https://llmops-demos-frg.web.app)
 
 ## 📋 Table of Contents
 
@@ -572,9 +569,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: [GitHub Issues](https://github.com/your-username/gcp-llm-retrieval-augmentation/issues)
-- **Documentation**: [Project Wiki](https://github.com/your-username/gcp-llm-retrieval-augmentation/wiki)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/gcp-llm-retrieval-augmentation/discussions)
+- **Issues**: [GitHub Issues](https://github.com/DEVELOPER-DEEVEN/gcp-llm-retrieval-augmentation/issues)
+- **Documentation**: [Project Wiki](https://github.com/DEVELOPER-DEEVEN/gcp-llm-retrieval-augmentation/wiki)
+- **Discussions**: [GitHub Discussions](https://github.com/DEVELOPER-DEEVEN/gcp-llm-retrieval-augmentation/discussions)
 
 ---
 
